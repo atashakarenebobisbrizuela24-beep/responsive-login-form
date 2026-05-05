@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Login Form</title>
+    
+        <link rel="stylesheet" href="https://unicons.iconscout.com/release/v4.0.0/css/line.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="form-card">
+            <h1>Login</h1>
+
+            
+            <form id="loginForm">
+            
+                <div class="form-group">
+                    <label for="email">Email Address:</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="Enter your email" 
+                        required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password:</label>
+                    <div class="container">
+                        <div class="input-box">
+                            <input type="password" id="password" name="password" placeholder="Enter your password" spellcheck="false" required />
+                                <i class="uil uil-eye-slash toggle" aria-label="Show password"></i>
+                        </div>
+                    </div>
+                    <span class="error-message" id="passwordError"></span>
+                    <small class="password-hint">At least 8 characters. Character variety recommended but optional.</small>
+                </div>
+
+                <div class="form-group checkbox">
+                    <input 
+                        type="checkbox" 
+                        id="rememberMe" 
+                        name="rememberMe">
+                    <label for="rememberMe" class="checkbox-label">Remember me</label>
+                </div>
+
+                <button type="submit" class="submit-btn">Login</button>
+            </form>
+
+            <div class="success-message" id="successMessage">
+                Login successful! Welcome back!
+            </div>
+
+            <div class="form-error" id="formError"></div>
+
+            <p class="signup-link">Don't have an account? <a href="#">Sign up here</a></p>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
